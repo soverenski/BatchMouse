@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build output
+build/
+dist/
+installer/
+*.spec.bak
+licenses/
+
+# User data and secrets: never commit
+data/
+exports/
+*.sqlite3
+*.sqlite3-journal
+app.log
+*.log
+.env
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

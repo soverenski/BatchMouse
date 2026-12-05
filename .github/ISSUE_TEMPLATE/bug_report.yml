@@ -1,0 +1,46 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please **do not** paste tokens or passwords. Check logs for personal file paths first.
+  - type: input
+    id: version
+    attributes:
+      label: BatchMouse version
+      description: Settings → About, for example 1.2.12
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [Windows 10, Windows 11, macOS, Linux, Other]
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System details
+      description: macOS/Linux version and, if you run from source, the Python and Tk versions
+  - type: dropdown
+    id: install
+    attributes:
+      label: How do you run it?
+      options: [Downloaded release, Run from source, Built it myself]
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened, and what did you expect?
+      description: Steps to reproduce help a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log (optional)
+      description: |
+        For click or scroll problems start with `BATCHMOUSE_DEBUG_KEYS=1` and paste the last lines of `app.log`.
+      render: text

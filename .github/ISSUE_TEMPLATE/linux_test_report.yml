@@ -1,0 +1,49 @@
+name: Linux test report
+description: Tell us how BatchMouse works on your Linux desktop (the Linux version has not been tested on a real desktop yet)
+title: "Linux test report: <distribution, desktop, X11/Wayland>"
+labels: [linux, testing]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping! The Linux version was only checked by automated tests. Please run through the checklist in
+        [README_LINUX.md](https://github.com/soverenski/BatchMouse/blob/main/README_LINUX.md) and tell us what worked and what did not.
+        A short "everything works" is also very useful.
+  - type: input
+    id: system
+    attributes:
+      label: Distribution and version
+      placeholder: Fedora 40, Ubuntu 24.04, Arch, ...
+    validations:
+      required: true
+  - type: input
+    id: desktop
+    attributes:
+      label: Desktop shell and session
+      placeholder: GNOME / KDE / Xfce ..., X11 or Wayland
+    validations:
+      required: true
+  - type: input
+    id: tk
+    attributes:
+      label: Tk version
+      description: "Run: python3 -c \"import tkinter; print(tkinter.Tcl().eval('info patchlevel'))\""
+  - type: dropdown
+    id: how
+    attributes:
+      label: How did you run it?
+      options:
+        - Release build (tar.gz)
+        - From source (run.sh)
+    validations:
+      required: true
+  - type: textarea
+    id: works
+    attributes:
+      label: What worked
+      description: Which checklist items passed?
+  - type: textarea
+    id: problems
+    attributes:
+      label: What did not work
+      description: Describe the problem, add screenshots and the last lines of `~/.local/share/BatchMouse/data/app.log` (remove personal paths).

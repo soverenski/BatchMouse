@@ -1,0 +1,10 @@
+APP_NAME = "BatchMouse"
+APP_VERSION = "1.3.0"
+APP_DISPLAY_VERSION = APP_VERSION
+APP_AUTHOR = "Egor Soverensky"
+APP_CREDIT = f"by {APP_AUTHOR}"           # пишется по-английски во всех языках интерфейса
+APP_COPYRIGHT = f"Copyright 2026 {APP_AUTHOR}"
+APP_LICENSE = "GPL-3.0-or-later"
+APP_REPO_URL = "https://github.com/soverenski/BatchMouse"
+APP_DONATE_URL = "https://boosty.to/soverensky"
+APP_DONATE_USDT_TRC20 = "TKKSvDg3FV6LmXFaYEtvxTsVpHtCRSACjz"      # публичный адрес TRON (USDT/TRX)
