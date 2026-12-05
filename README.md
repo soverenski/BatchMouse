@@ -1,114 +1,209 @@
-<p align="center"><img src="assets/app_512.png" width="140" alt="BatchMouse logo"></p>
+ <p align="center">
+  <img src="assets/app_512.png" width="140" alt="BatchMouse logo">
+</p>
 
-# BatchMouse
+<h1 align="center">BatchMouse</h1>
 
-*by Egor Soverensky* · [Русская версия](README.ru.md)
+<p align="center">
+  <strong>A smarter way to organize and prepare your photo archive for Pinterest.</strong>
+</p>
 
-A desktop tool for gradually publishing a large personal photo archive to Pinterest. It finds exact duplicates,
-helps you pick photos, prepares a CSV with titles and a posting schedule, uploads the images to storage you choose,
-and keeps track of every stage. Everything runs on your computer; your original photos are never modified.
+<p align="center">
+  <em>by Egor Soverensky</em>
+  ·
+  <a href="README.ru.md">Русская версия</a>
+</p>
 
-> **Not affiliated with Pinterest.** BatchMouse is an independent project. Pinterest is a trademark of Pinterest, Inc.
-> You are responsible for following Pinterest's rules; see the ⚠ button inside the app.
+<p align="center">
+  A desktop application for managing large personal photo archives and gradually publishing them to Pinterest.
+  Find duplicates, organize your collection, prepare images and metadata, and keep track of every publishing stage.
+</p>
 
-<!-- Add screenshots here, for example: ![Main window](docs/screenshots/main.png) -->
+<p align="center">
+  <strong>Windows · macOS · Linux</strong>
+</p>
+
+---
+
+## Explore BatchMouse
+
+<p align="center">   <img src="docs/screenshots/full-screen.png" width="100%" alt="BatchMouse full application view"> </p>
+
+<p align="center">   <img src="docs/screenshots/gallery-1.png" width="100%" alt="BatchMouse photo gallery"> </p>
+
+## What is BatchMouse?
+
+BatchMouse helps you turn a large collection of photographs into an organized publishing workflow.
+
+Instead of manually sorting thousands of files, preparing images one by one, and keeping track of uploads, you can manage the entire process from one desktop application.
+
+Your archive stays on your computer. Your original photographs are never modified.
+
+> **Independent project.** BatchMouse is not affiliated with Pinterest. Pinterest is a trademark of Pinterest, Inc. You are responsible for following Pinterest's rules; see the ⚠ button inside the application.
 
 ## Features
 
-- Scan folders (including external drives), detect exact duplicates, find and remove deleted files on rescan.
-- Gallery with a photo viewer, "For publishing" / "Private" marks, titles and descriptions.
-- Export: metadata-free JPEG copies (no EXIF, no GPS) plus CSV files for Pinterest's bulk upload, with a schedule.
-- Image storage: GitHub Pages, S3-compatible (Cloudflare R2, Backblaze B2, AWS S3, ...), WebDAV, FTP/FTPS, or manual.
-- Stage tracking per export batch: created → on storage → links verified → accepted by Pinterest → storage cleaned.
-- Windows and macOS (stable) and Linux (not tested on a real desktop, help wanted: see [Platform status](#platform-status)). Interface in Russian, English, Spanish, Portuguese (Brazil), German and French (the last four are beta translations: corrections are welcome). No telemetry, no accounts, no ads.
+- **Archive scanning** — scan folders and external drives, detect exact duplicates, and identify deleted files when rescanning.
+- **Photo gallery** — browse your collection, view images, assign publishing or private marks, and manage titles and descriptions.
+- **Publishing preparation** — export metadata-free JPEG copies (without EXIF or GPS data) and CSV files for Pinterest bulk upload, including a posting schedule.
+- **Flexible image storage** — use GitHub Pages, S3-compatible services (Cloudflare R2, Backblaze B2, AWS S3), WebDAV, FTP/FTPS, or manual upload.
+- **Publishing workflow tracking** — track each export batch through its stages: created → on storage → links verified → accepted by Pinterest → storage cleaned.
+- **Multilingual interface** — Russian, English, Spanish, Brazilian Portuguese, German and French. The last four are beta translations; corrections are welcome.
+
+No telemetry. No accounts. No ads.
 
 ## Download
 
-Get the latest build from the [Releases](https://github.com/soverenski/BatchMouse/releases) page:
+Get the latest version from [**GitHub Releases**](https://github.com/soverenski/BatchMouse/releases).
 
-| System | File | First launch |
-|---|---|---|
-| Windows 10/11 | `BatchMouse-windows.zip` (unzip and run `BatchMouse.exe`) | SmartScreen may warn because the build is not code-signed: *More info → Run anyway* |
-| macOS 11+ | `BatchMouse-macos.zip` (unzip, move `BatchMouse.app` to Applications) | Right-click → *Open* the first time, or `xattr -dr com.apple.quarantine BatchMouse.app` |
-| Linux | `BatchMouse-linux-<arch>.tar.gz` | **Not tested on a real desktop** (see below). Run `./BatchMouse/BatchMouse`; `install_linux.sh` adds a menu entry |
+| System        | Download                         | First launch                                                                                                                                     |
+| ------------- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Windows 10/11 | `BatchMouse-windows.zip`         | Extract and run `BatchMouse.exe`. SmartScreen may warn because the build is not code-signed: select *More info → Run anyway*.                    |
+| macOS 11+     | `BatchMouse-macos.zip`           | Extract and move `BatchMouse.app` to Applications. Right-click → *Open* on first launch, or run `xattr -dr com.apple.quarantine BatchMouse.app`. |
+| Linux         | `BatchMouse-linux-<arch>.tar.gz` | Not tested on a real desktop. Run `./BatchMouse/BatchMouse`; `install_linux.sh` adds a menu entry.                                               |
 
-Verify downloads with `SHA256SUMS.txt` from the same release.
+Verify downloads using `SHA256SUMS.txt` included in the same release.
 
 ## Platform status
 
-| System | Status |
-|---|---|
-| Windows 10/11 | **Stable.** Tested by the author. |
-| macOS 11+ | **Stable.** Tested by the author on a MacBook (Apple Silicon). |
-| Linux | **Not tested on a real desktop.** The port was checked only by automated tests (virtual X11 display) and unit tests. It may work, but expect rough edges. |
+| Platform      | Status                                                                                                                                   |
+| ------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Windows 10/11 | **Stable.** Tested by the author.                                                                                                        |
+| macOS 11+     | **Stable.** Tested by the author on a MacBook with Apple Silicon.                                                                        |
+| Linux         | **Experimental.** Checked only through automated tests using a virtual X11 display and unit tests. Real desktop testing is still needed. |
 
-**Linux users, your help is welcome!** If you can run BatchMouse on Linux, please go through the short checklist in
-[README_LINUX.md](README_LINUX.md) and share the result with a
-[Linux test report](https://github.com/soverenski/BatchMouse/issues/new?template=linux_test_report.yml). Fixes by pull request are
-very welcome too. Thank you!
+**Linux users, your help is welcome!**
+
+If you can run BatchMouse on Linux, please complete the checklist in [README_LINUX.md](README_LINUX.md) and share your results using the [Linux test report](https://github.com/soverenski/BatchMouse/issues/new?template=linux_test_report.yml).
+
+Contributions and pull requests are very welcome. Thank you!
 
 ## Run from source
 
-Requires Python 3.10+ **with Tk** (python.org builds include it; Debian/Ubuntu: `sudo apt install python3-tk python3-venv`).
+Requires Python 3.10+ **with Tk**. Python.org builds include Tk; on Debian/Ubuntu install it with:
+
+```bash
+sudo apt install python3-tk python3-venv
+```
+
+Clone the repository and install dependencies:
 
 ```bash
 git clone https://github.com/soverenski/BatchMouse.git
 cd BatchMouse
-python3 -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
+python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python app.py
 ```
 
-Shortcuts: `run.bat` (Windows), `run.command` (macOS), `run.sh` (Linux). More details: [README_MAC.md](README_MAC.md),
-[README_LINUX.md](README_LINUX.md) (also in Russian: [README_MAC.ru.md](README_MAC.ru.md), [README_LINUX.ru.md](README_LINUX.ru.md)).
+On Windows, activate the environment with:
+
+```bash
+.venv\Scripts\activate
+```
+
+Convenient launch scripts are also included:
+
+- Windows: `run.bat`
+- macOS: `run.command`
+- Linux: `run.sh`
+
+Additional platform guides:
+
+- [macOS guide](README_MAC.md)
+- [Linux guide](README_LINUX.md)
+- [macOS guide in Russian](README_MAC.ru.md)
+- [Linux guide in Russian](README_LINUX.ru.md)
 
 ## Build
 
+Install the build dependencies:
+
 ```bash
 pip install -r requirements.txt -r requirements-build.txt
-pyinstaller BatchMouse.spec --noconfirm --clean          # Windows (or build_exe.bat; Inno Setup adds an installer)
-pyinstaller BatchMouse-mac.spec --noconfirm --clean      # macOS  (or ./build_mac.sh)
-pyinstaller BatchMouse-linux.spec --noconfirm --clean    # Linux  (or ./build_linux.sh)
 ```
 
-Build on the system you are targeting. Release builds are produced by GitHub Actions, see [RELEASING.md](RELEASING.md).
+Build for your target platform:
+
+```bash
+pyinstaller BatchMouse.spec --noconfirm --clean
+pyinstaller BatchMouse-mac.spec --noconfirm --clean
+pyinstaller BatchMouse-linux.spec --noconfirm --clean
+```
+
+Alternatively, use the provided build scripts:
+
+- Windows: `build_exe.bat`
+- macOS: `build_mac.sh`
+- Linux: `build_linux.sh`
+
+Build on the system you are targeting. Release builds are produced using GitHub Actions. See [RELEASING.md](RELEASING.md).
 
 ## Where your data lives
 
-| System | Folder |
-|---|---|
-| Windows | `%LOCALAPPDATA%\BatchMouse` |
-| macOS | `~/Library/Application Support/BatchMouse` |
-| Linux | `~/.local/share/BatchMouse` |
+BatchMouse stores its database, thumbnail cache, exports and logs locally.
 
-It holds the database, thumbnail cache, exports and the log. Tokens and passwords go to the system's secure
-storage where available. Details: [PRIVACY.md](PRIVACY.md).
+| Platform | Data directory                             |
+| -------- | ------------------------------------------ |
+| Windows  | `%LOCALAPPDATA%\BatchMouse`                |
+| macOS    | `~/Library/Application Support/BatchMouse` |
+| Linux    | `~/.local/share/BatchMouse`                |
+
+Tokens and passwords are stored using the system's secure storage where available.
+
+For more information, see [PRIVACY.md](PRIVACY.md).
 
 ## Privacy
 
-BatchMouse has no telemetry and sends nothing to its author. Data leaves your computer only to the storage
-services you configure and, when you upload the CSV yourself, to Pinterest. Images you upload to public hosting
-(for example GitHub Pages) are public. Read [PRIVACY.md](PRIVACY.md).
+BatchMouse has no telemetry and sends no data to its author.
+
+Information leaves your computer only when you:
+
+- Connect to a storage service you have configured.
+- Upload the prepared CSV yourself to Pinterest.
+
+**Important:** Images uploaded to public hosting services, such as GitHub Pages, are publicly accessible.
+
+Read the full [Privacy Policy](PRIVACY.md).
 
 ## Support the project
 
-BatchMouse is free and developed by one author. If it is useful to you, you can support its development:
+BatchMouse is free software developed independently by one author.
 
-- **Boosty:** <https://boosty.to/soverensky> (bank cards)
-- **Crypto:** USDT or TRX, **TRON network (TRC-20) only**: `TKKSvDg3FV6LmXFaYEtvxTsVpHtCRSACjz`
+If you find it useful, you can support its development:
 
-Donations are optional and do not give any extra rights or features. A star, a bug report, a translation fix or a Linux
-test report helps just as much.
+- **Boosty:** [https://boosty.to/soverensky](https://boosty.to/soverensky) (bank cards)
+- **Crypto:** USDT or TRX — **TRON network (TRC-20) only**:
+
+  `TKKSvDg3FV6LmXFaYEtvxTsVpHtCRSACjz`
+
+Donations are entirely optional and do not provide additional rights or features.
+
+A GitHub star, a bug report, a translation improvement or a Linux test report is equally appreciated.
 
 ## Contributing
 
-Bug reports, translation fixes, Linux testing and pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Security issues:
-[SECURITY.md](SECURITY.md). Changes: [CHANGELOG.md](CHANGELOG.md).
+Contributions are welcome!
+
+You can help with:
+
+- Bug reports and suggestions.
+- Translation corrections.
+- Linux testing.
+- Code improvements and pull requests.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+For security-related issues, see [SECURITY.md](SECURITY.md).
+
+For the project history, see [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
-BatchMouse is free software under the **GNU General Public License v3.0 or later** (see [LICENSE](LICENSE)). It
-comes with no warranty. Third-party components and why the license is GPL: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+BatchMouse is free software distributed under the **GNU General Public License v3.0 or later**.
 
-The BatchMouse name and logo are the author's. You may redistribute the unmodified program with them; if you publish a
-modified fork, please give it a different name and logo.
+See [LICENSE](LICENSE).
+
+The software comes with no warranty. Information about third-party components and licensing is available in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+The BatchMouse name and logo are the author's. You may redistribute the unmodified program with them; if you publish a modified fork, please give it a different name and logo.
