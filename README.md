@@ -27,9 +27,19 @@
 
 ## Explore BatchMouse
 
-<p align="center">   <img src="docs/screenshots/full-screen.png" width="100%" alt="BatchMouse full application view"> </p>
+<p align="center"><img src="docs/screenshots/home-1.jpg" width="100%" alt="BatchMouse home screen"></p>
 
-<p align="center">   <img src="docs/screenshots/gallery-1.png" width="100%" alt="BatchMouse photo gallery"> </p>
+<table>
+  <tr>
+    <td><img src="docs/screenshots/gallery-1.jpg" alt="Photo gallery"><br><sub>Gallery: mark photos for publishing</sub></td>
+    <td><img src="docs/screenshots/full-screen.jpg" alt="Photo viewer"><br><sub>Viewer: titles, descriptions, private marks</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/new-export.jpg" alt="New export"><br><sub>Export: titles, schedule, board</sub></td>
+    <td><img src="docs/screenshots/storage-1.jpg" alt="Storage"><br><sub>Storage: free hosting on GitHub Pages</sub></td>
+  </tr>
+</table>
+
 
 ## What is BatchMouse?
 
